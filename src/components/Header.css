@@ -1,0 +1,19 @@
+.header {
+  text-align: left;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid var(--surface-border);
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.header p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}

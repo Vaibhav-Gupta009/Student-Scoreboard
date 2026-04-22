@@ -1,0 +1,110 @@
+.table-container {
+  background: var(--surface);
+  padding: 2rem;
+  border: 2px solid var(--surface-border);
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+}
+
+.table-container h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.student-table th {
+  text-align: left;
+  padding: 1rem;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--surface-border);
+  border-top: 2px solid var(--surface-border);
+}
+
+.student-row td {
+  padding: 1rem;
+  border-bottom: 1px solid #e4e4e7;
+  vertical-align: middle;
+}
+
+.student-row:last-child td {
+  border-bottom: 2px solid var(--surface-border);
+}
+
+.student-name {
+  font-weight: 700;
+}
+
+.score-display {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.score-input {
+  width: 70px;
+  padding: 0.5rem;
+  background: #fff;
+  border: 2px solid var(--surface-border);
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  display: inline-block;
+  text-transform: uppercase;
+  border: 2px solid;
+}
+
+.status-badge.pass {
+  color: var(--success);
+  background: var(--success-bg);
+  border-color: var(--success);
+}
+
+.status-badge.fail {
+  color: var(--danger);
+  background: var(--danger-bg);
+  border-color: var(--danger);
+}
+
+.btn-edit, .btn-save {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: 2px solid var(--surface-border);
+  background: #fff;
+  color: var(--text-primary);
+}
+
+.btn-edit:hover {
+  background: #e4e4e7;
+}
+
+.btn-save {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.btn-save:hover {
+  background: #fff;
+  color: var(--primary);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+  font-weight: 700;
+  border: 2px dashed var(--surface-border);
+}

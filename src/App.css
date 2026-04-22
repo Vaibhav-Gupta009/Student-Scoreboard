@@ -1,0 +1,23 @@
+.app-container {
+  width: 100%;
+  max-width: 900px;
+  margin-top: 2rem;
+}
+
+.glass-panel {
+  background: var(--surface);
+  border: 3px solid var(--surface-border);
+  padding: 2.5rem;
+  box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.left-panel, .right-panel {
+  width: 100%;
+}
